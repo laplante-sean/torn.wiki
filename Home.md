@@ -4,12 +4,31 @@ Welcome to the torn wiki!
 
 ## Future work/Ideas
 
+​Things I'll maybe do someday if this proof-of-concept turns out to be fun
+
 * Come up with a level where you have to have the clone kill you
 * build targets that can be shot to teach shooting in tutorial level
 * build key icons for tutorial level
 * add particle effects to running, gun impact, etc
 * consider adding bounce physics to bullet
 * teach zoom in and out with target to shoot that are far away
+* ​More platforming
+* Enemies (more uses for the gun)
+* Blocks - So that you don't always need a person to stand on a button
+* More ways to open doors
+    * Completing more complex actions like shooting a bunch of targets
+    * Solving a puzzle
+    * etc.
+* More puzzles/levels (obviously)
+    * Specifically, I wanted one where you'd have to make the "loop" version of you shoot the "real" version of you. In that case you'd take control of the "loop" version.
+* Level editor - This game seems like it could benefit from a level editor
+* Bouncing tiles - Tiles that bounce bullets - Used to make more complicated puzzles when direct line of sight to "loop" you is not available.
+* More than one loop? How many yous is to many yous?
+* More time mechanics
+    * Freezes things in place
+    * Slowing things down
+    * etc...
+* A story? (see below)
 
 ### Puzzles:
 
